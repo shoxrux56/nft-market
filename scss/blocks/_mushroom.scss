@@ -1,0 +1,77 @@
+.mushroom {
+    background: linear-gradient(
+            180deg,
+            rgba(162.0000457763672, 89.00000762939453, 255, 0),
+            rgba(162, 89, 255, 1) 100%
+        ),
+        url('../img/mushroom-bg.png') center center/cover no-repeat;
+    padding-top: 360px;
+    padding-bottom: 60px;
+    .mushroom__items {
+        position: relative;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 30px;
+        .mushroom__owner {
+            background: var(--dark);
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+        .mushroom__title {
+            font-size: 51px;
+            font-weight: 600;
+            color: var(--light);
+            line-height: 110%;
+        }
+        .mushroom__timer {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            background: #3b3b3b80;
+            border-radius: 20px;
+            padding: 30px;
+            color: var(--light);
+            &-title {
+                font-size: 12px;
+                font-family: var(--space-mono);
+            }
+            &-content {
+                display: flex;
+                align-items: start;
+                gap: 10px;
+                font-size: 28px;
+                font-weight: 700;
+                font-family: var(--space-mono);
+                margin-top: 10px;
+            }
+            &-num {
+                font-size: 38px;
+                font-weight: 700;
+            }
+            &-name {
+                font-size: 12px;
+                font-weight: 400;
+            }
+        }
+        .mushroom__btn {
+            padding: 19px 50px;
+            background: var(--light);
+            color: var(--dark);
+            border-color: var(--light);
+            transition: 0.3s all;
+            i {
+                transition: 0.3s all;
+                color: var(--purple);
+            }
+            &:hover {
+                background: none;
+                color: var(--light);
+                i {
+                    color: var(--light);
+                }
+            }
+        }
+    }
+}

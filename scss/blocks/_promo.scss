@@ -1,0 +1,60 @@
+.promo {
+    padding-block: 80px;
+    .promo__items {
+        height: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+        gap: 30px;
+        .promo__text {
+            .promo__title {
+                font-weight: 600;
+                font-size: var(--main-title-size);
+                line-height: 110%;
+                color: var(--light);
+            }
+            .promo__subtitle {
+                margin-top: 20px;
+            }
+        }
+        .promo__card {
+            grid-column: 2/3;
+            grid-row: 1/4;
+            border-radius: 20px;
+            background: var(--dark-gray);
+            .promo__card-img {
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                border-radius: 20px 20px 0 0;
+            }
+            .promo__card-text {
+                padding: 22px 20px;
+            }
+            @include up-animation;
+        }
+        .promo__btn {
+            padding-block: 19px;
+            max-width: 224px;
+        }
+        .promo__info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            .promo__info-item {
+                .promo__info-value {
+                    font-family: var(--space-mono);
+                    font-size: 28px;
+                    font-weight: 700;
+                    color: var(--light);
+                    line-height: 140%;
+                }
+                .promo__info-title {
+                    font-size: 24px;
+                    color: var(--light);
+                    line-height: 160%;
+                }
+            }
+        }
+    }
+}

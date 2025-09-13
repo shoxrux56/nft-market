@@ -1,0 +1,26 @@
+.join {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    .join__items {
+        height: 100%;
+        background: var(--dark-gray);
+        padding: 60px;
+        border-radius: 20px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        gap: 80px;
+        .join__img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        .join__content {
+            .join__form {
+                margin-top: 40px;
+                
+            }
+        }
+    }
+}

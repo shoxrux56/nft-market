@@ -1,0 +1,45 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: var(--dark);
+    padding: var(--header-block-padding) var(--header-inline-padding);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .header__menu {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        gap: 50px;
+        li {
+            a {
+                font-weight: 600;
+                line-height: 140%;
+                color: var(--light);
+                text-decoration: none;
+                transition: 0.3s all;
+                &::after {
+                    content: '';
+                    display: block;
+                    height: 2px;
+                    width: 0%;
+                    background: var(--purple);
+                    transition: 0.3s all;
+                }
+                &:hover::after {
+                    width: 100%;
+                }
+                &:active {
+                    color: var(--purple);
+                }
+            }
+            button {
+                padding: 19px 30px;
+            }
+        }
+    }
+    .header__burger {
+        display: none;
+    }
+}

@@ -1,0 +1,25 @@
+.category {
+    padding-block: var(--padding-block-size);
+    .category__items {
+        .category__content {
+            margin-top: var(--margin-top-size);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            .category__item {
+                border-radius: 20px;
+                background: var(--dark-gray);
+                @include up-animation;
+                &-img {
+                    width: 100%;
+                }
+                &-title {
+                    padding: 20px 30px 25px 30px;
+                    color: var(--light);
+                    font-size: 22px;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+}

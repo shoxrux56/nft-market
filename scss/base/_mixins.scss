@@ -1,0 +1,120 @@
+.full_btn_style {
+    border-radius: 20px;
+    background: var(--purple);
+    color: var(--light);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+    border: 2px solid var(--purple);
+    transition: 0.3s all;
+    &:hover {
+        background: none;
+        i {
+            color: var(--purple);
+        }
+    }
+    &:active {
+        transform: scale(0.95);
+    }
+}
+
+@mixin empty_btn_style {
+    border: 2px solid var(--purple);
+    color: var(--light);
+    font-weight: 600;
+    border-radius: 20px;
+    background: none;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s all;
+    i {
+        color: var(--purple);
+        transition: 0.3s all;
+    }
+    &:hover {
+        background: var(--purple);
+        i {
+            color: var(--light);
+        }
+    }
+    &:active {
+        transform: scale(0.95);
+    }
+}
+
+.title {
+    font-size: var(--title-size);
+    font-weight: 600;
+    line-height: 120%;
+    color: var(--light);
+}
+
+.subtitle {
+    line-height: 160%;
+    font-size: var(--subtitle-size);
+    color: var(--light);
+}
+
+.little_title {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--light);
+}
+
+.owner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--light);
+    margin-top: 10px;
+}
+
+@mixin up-animation {
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s all;
+    &:hover {
+        transform: translate(5px, -5px);
+        box-shadow: -5px 5px 15px 3px #000;
+    }
+}
+
+.heading_style {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    button {
+        @include empty_btn_style;
+        padding: 19px 50px;
+    }
+}
+
+.form_style {
+    position: relative;
+    display: flex;
+    align-items: center;
+    input {
+        width: 100%;
+        height: 60px;
+        border-radius: 20px;
+        outline: none;
+        border: none;
+        padding-left: 20px;
+    }
+    button {
+        height: 60px;
+        position: absolute;
+        right: 0;
+        padding: 19px 50px;
+        &:hover {
+            background: var(--light);
+            color: var(--purple);
+        }
+    }
+}

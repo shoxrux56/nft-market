@@ -1,0 +1,82 @@
+.footer {
+    background: var(--dark-gray);
+    padding-block: 40px;
+    .footer__items {
+        height: 100%;
+        .footer__content {
+            display: flex;
+            gap: 10px;
+            .footer__item {
+                .footer__item-logo {
+                    display: block;
+                    width: 243px;
+                    img {
+                        width: 100%;
+                    }
+                }
+                .footer__item-text {
+                    color: #cccccc;
+                    text-decoration: none;
+                }
+                .footer__item-descr {
+                    margin-top: 13px;
+                }
+                .footer__item-social {
+                    margin-top: 20px;
+                    .footer__item-social_icons {
+                        margin-top: 15px;
+                        display: flex;
+                        gap: 10px;
+                        a {
+                            font-size: 20px;
+                            text-decoration: none;
+                            color: var(--gray);
+                        }
+                    }
+                }
+                .footer__item-title {
+                    font-size: 22px;
+                    font-weight: 700;
+                    color: var(--light);
+                    font-family: var(--space-mono);
+                    margin-bottom: 25px;
+                }
+                .footer__item-form {
+                    margin-top: 20px;
+                }
+                .footer__item-list {
+                    list-style: none;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                }
+                .footer__item-social a, .footer__item-list li a {
+                    transition: 0.3s all;
+                    &:hover {
+                        color: #fff;
+                    }
+                }
+                &:nth-child(1) {
+                    padding-right: 84px;
+                    width: 327.41px;
+                }
+                &:nth-child(2) {
+                    width: 240px;
+                }
+                &:nth-child(3) {
+                    width: 420px;
+                    .footer__item-text {
+                        padding-right: 90px;
+                    }
+                }
+            }
+        }
+        .footer__down {
+            margin-top: 30px;
+            border-top: 1px solid #858584;
+            padding-top: 20px;
+            color: #cccccc;
+            font-size: 12px;
+        }
+    }
+}
